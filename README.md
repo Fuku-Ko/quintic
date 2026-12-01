@@ -13,7 +13,7 @@ This repository provides:
 1. **Fully Inlined LaTeX Formula:** An explicit closed-form expression for the roots written solely in terms of the original coefficients ($`a, \dots, f`$), radicals, and $`{}_2F_1`$, without any intermediate variables.
 2. **Compiled PDF Documents:** Chunked PDF files of the expanded formula.
 
-## 2. Acknowledgments & License　for Engilish (AI generated)
+## 2. Acknowledgments and License for Engilish (AI generated)
 The specifications, Python code, and LaTeX formulas in this repository were generated using AI (Gemini / Antigravity) under human architectural design and verified against high-precision numerical root-finding (`mpmath`). Released under the **MIT License**.
 
 ## 3. 日本語による解説
@@ -24,9 +24,10 @@ The specifications, Python code, and LaTeX formulas in this repository were gene
 
 ```math
 a x^5 + b x^4 + c x^3 + d x^2 + e x + f = 0 \quad (a \neq 0)
+
 ```
 
-の解の公式をガウスの超幾何函数と、元の係数のみで書き下したものである。
+の解の公式を、ガウスの超幾何函数と元の係数のみで書き下したものである。
 
 ### 背景
 
