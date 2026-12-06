@@ -1,13 +1,27 @@
 # Quintic formula (五次方程式の解の公式)
 
-## 1. Overview for Engilish (AI generated)
-While the Abel-Ruffini theorem proves that the general quintic equation
+## 1. Overview for English (AI generated)
+While the Abel–Ruffini theorem proves that the general quintic equation
 
 ```math
 a x^5 + b x^4 + c x^3 + d x^2 + e x + f = 0 \quad (a \neq 0)
 ```
 
 cannot be solved using only elementary arithmetic operations and radicals, it **can** be solved in closed form using **Gauss's hypergeometric functions** ($`{}_2F_1`$), following Felix Klein's icosahedral theory.
+
+Here, Gauss's hypergeometric function $`{}_2F_1(\alpha, \beta; \gamma; z)`$ is defined for $`\vert{}z\vert{} < 1`$ by the power series
+
+```math
+{}_2F_1(\alpha, \beta; \gamma; z) = \sum_{n=0}^{\infty} \frac{(\alpha)_n (\beta)_n}{(\gamma)_n} \frac{z^n}{n!} = 1 + \frac{\alpha\beta}{\gamma} z + \frac{\alpha(\alpha+1)\beta(\beta+1)}{\gamma(\gamma+1)} \frac{z^2}{2!} + \cdots \quad (\gamma \notin \{0, -1, -2, \dots\}),
+```
+
+where $`(q)_n`$ denotes the rising Pochhammer symbol:
+
+```math
+(q)_n = \begin{cases} 1 & (n = 0), \\ q(q+1)\cdots(q+n-1) & (n \ge 1), \end{cases}
+```
+
+and is extended to the rest of the complex plane (with a branch cut along $`[1, \infty)`$) by analytic continuation.
 
 This repository provides:
 1. **Fully Inlined LaTeX Formula:** An explicit closed-form expression for the roots written solely in terms of the original coefficients ($`a, \dots, f`$), radicals, and $`{}_2F_1`$, without any intermediate variables.
@@ -31,11 +45,15 @@ a x^5 + b x^4 + c x^3 + d x^2 + e x + f = 0 \quad (a \neq 0)
 
 ### 背景
 
-5次方程式には一般的な代数的な解の公式が存在しないことが証明されている。しかし、特殊関数などの級数を用いることによって、解析的な解の公式を書くことは可能であることが知られており、ここではガウスの超幾何函数による解の公式(Kleinによる)を、生成AIである Gemini 4 Neon および Gemini 4 Hydrogen を活用して生成した。
+　5次方程式には一般的な代数的な解の公式が存在しないことが証明されている。しかし、特殊関数などの級数を用いることによって、解析的な解の公式を書くことは可能であることが知られており、ヤコビの楕円関数によるもの、本形式によるものなどいくつかのバリエーションが知られている。その表記としては、解と係数の間に新しい変数を定義して、解の構造がよく分かるよう書かれたものが多い。しかし、2026年時点で日本の中学生・高校生が学ぶ2次方程式の解の公式は、2次係数から定数項までを$`(a,b,c）`$の文字とするものであり、それら以外に変数を定義せずに書かれるもの、いわゆる $`a x^2 + b x + c = 0 \quad (a \neq 0)`$ の解 $`x = \frac{-b \pm \sqrt{b^2 -4ac}}{2a}`$ である。この延長として納得の行く形式で5次方程式の解の公式を書き下したい。
+ 
+ 　ここでは、水素原子のシュレディンガー方程式を解く際に登場するルジャンドルの陪多項式やヤコビの多項式にも関連の深い、ガウスの超幾何函数($`{}_2F_1`$、定義は1節を参照のこと)による解の公式(Klein、Nashによる)を、元の係数$`(a,b,c,d,e,f)`$のみで、生成AIである Gemini 4 Neon および Gemini 4 Hydrogen を活用して書き下した。この表記であれば、中高生、広い理科大学生にも受け入れられやすいのではないかと考えている。
 
 ### 内容
 
 * ここでは解の公式のみ(PDF, TeX)を置いている。
+* 元の係数$`(a,b,c,d,e,f)`$、四則演算、冪乗と冪乗根、超幾何関数 $`{}_2F_1`$ のみで書かれている。
+* 文量にして2000万字、100 MBを超えている。
 
 ### 作成方法
 
