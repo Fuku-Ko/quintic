@@ -31,7 +31,17 @@ a x^5 + b x^4 + c x^3 + d x^2 + e x + f = 0 \quad (a \neq 0)
 
 ### 背景
 
-5次方程式には一般的な代数的な解の公式が存在しないことが証明されている。しかし、特殊関数などの級数を用いることによって、解析的な解の公式を書くことは可能であることが知られており、ここではガウスの超幾何函数による解の公式(Kleinによる)を生成AIを活用して生成した。プライベートレポジトリ内ではTeXコードが解として妥当であることの検証ができているが、PDFに書かれた解の直接的な検証は今後の課題である。
+5次方程式には一般的な代数的な解の公式が存在しないことが証明されている。しかし、特殊関数などの級数を用いることによって、解析的な解の公式を書くことは可能であることが知られており、ここではガウスの超幾何函数による解の公式(Kleinによる)を、生成AIである Gemini 4 Neo および Gemini 4 Hydrogen を活用して生成した。
+
+### 内容
+
+* ここでは解の公式のみ(PDF, TeX)を置いている。
+
+### 作成方法
+
+* 別のプライベートレポジトリ内で作成過程を残している。PythonコードによりTeXファイルを作成させ、それをPDFに変換している。
+* 別のプライベートレポジトリ内では、検証も残している。TeXコードが解として妥当であることの検証はできている。
+* PDFに書かれた解の直接的な検証(OCRにての読み取り)や、数学的な手続きの詳細理解は今後の課題である。
 
 ### ファイル構成
 
@@ -50,3 +60,34 @@ project-root/
 ## 4. バージョン履歴(ここでのみ管理)
 * 2026/11/30: 1.0.0 作成しました。
 * 2026/12/06: 1.1.0 解の配置を整えました。
+
+## 5. 補足：3次方程式の解の公式について
+
+応用上、3次方程式の解の公式は知っておいても良い部類に入るため、紹介していく予定である。
+
+3次方程式
+
+```math
+ax^3 +bx^2 +cx +d =0\quad (a \neq 0)
+```
+
+の解の公式は、
+
+```math
+\begin{eqnarray}
+x&=&-\dfrac{b}{3a}-\sqrt[3]{\dfrac{2b^3 -9abc +27a^2 d}{54a^3} +\sqrt{\left( \dfrac{2b^3 -9abc +27a^2 d}{54a^3}\right)^2 -\left( \dfrac{b^2 -3ac}{9a^2}\right)^3}}\nonumber\\&&
+-\sqrt[3]{\dfrac{2b^3 -9abc +27a^2 d}{54a^3} -\sqrt{\left( \dfrac{2b^3 -9abc +27a^2 d}{54a^3}\right)^2 -\left( \dfrac{b^2 -3ac}{9a^2}\right)^3}}, \nonumber\\
+&&-\dfrac{b}{3a}-\dfrac{-1+\sqrt{3}i}{2}\sqrt[3]{\dfrac{2b^3 -9abc +27a^2 d}{54a^3} +\sqrt{\left( \dfrac{2b^3 -9abc +27a^2 d}{54a^3}\right)^2 -\left( \dfrac{b^2 -3ac}{9a^2}\right)^3}}\nonumber\\&& -\dfrac{-1-\sqrt{3}i}{2}\sqrt[3]{\dfrac{2b^3 -9abc +27a^2 d}{54a^3} -\sqrt{\left( \dfrac{2b^3 -9abc +27a^2 d}{54a^3}\right)^2 -\left( \dfrac{b^2 -3ac}{9a^2}\right)^3}}, \nonumber\\
+&&-\dfrac{b}{3a}-\dfrac{-1-\sqrt{3}i}{2}\sqrt[3]{\dfrac{2b^3 -9abc +27a^2 d}{54a^3} +\sqrt{\left( \dfrac{2b^3 -9abc +27a^2 d}{54a^3}\right)^2 -\left( \dfrac{b^2 -3ac}{9a^2}\right)^3}}\nonumber\\&& -\dfrac{-1+\sqrt{3}i}{2}\sqrt[3]{\dfrac{2b^3 -9abc +27a^2 d}{54a^3} -\sqrt{\left( \dfrac{2b^3 -9abc +27a^2 d}{54a^3}\right)^2 -\left( \dfrac{b^2 -3ac}{9a^2}\right)^3}} \nonumber
+\end{eqnarray}
+```
+
+あるいは
+
+```math
+\begin{eqnarray}
+x=-\dfrac{b}{3a}-\dfrac{2\sqrt{b^2 -3ac}}{3a} \cos \left\{ \dfrac{1}{3}\cos^{-1} \dfrac{2b^3 -9abc +27a^2 d}{2(b^2 -3ac)\sqrt{b^2 -3ac}} +\dfrac{2}{3}n\pi \right\} \ \ \ (n=0,1,2) \nonumber
+\end{eqnarray}
+```
+
+である。
