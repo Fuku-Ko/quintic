@@ -39,10 +39,10 @@ a x^5 + b x^4 + c x^3 + d x^2 + e x + f = 0 \quad (a \neq 0)
 
 ```text
 project-root/
-├── tex/
-│   └── *.tex               # TeX 形式の解の公式
 ├── pdf/
 │   └── *.pdf               # PDF 形式の解の公式
+├── tex/
+│   └── *.tex               # TeX 形式の解の公式
 ├── LICENSE                 # ライセンスファイル（MIT）
 └── README.md               # 本解説
 ```
