@@ -1,0 +1,233 @@
+{
+  "monic": false,
+  "all_roots": false,
+  "coeff_style": "abcdef",
+  "font_size_pt": 5.0,
+  "baseline_skip_pt": 6.0,
+  "margin_mm": 3.0,
+  "chars_per_chunk": 5000000,
+  "paragraph_chars": 40000,
+  "dag_overview": "dag_overview.tex",
+  "roots": {
+    "root0": {
+      "root_index": 0,
+      "total_formula_chars": 148320356,
+      "chunk_count": 30,
+      "first_chunk": "inline_root0_part_00001.tex",
+      "middle_chunk": "inline_root0_part_00016.tex",
+      "last_chunk": "inline_root0_part_00030.tex",
+      "chunks": [
+        {
+          "part_index": 1,
+          "filename": "inline_root0_part_00001.tex",
+          "start_char": 0,
+          "end_char": 5000013,
+          "formula_chars": 5000013
+        },
+        {
+          "part_index": 2,
+          "filename": "inline_root0_part_00002.tex",
+          "start_char": 5000013,
+          "end_char": 10000027,
+          "formula_chars": 5000014
+        },
+        {
+          "part_index": 3,
+          "filename": "inline_root0_part_00003.tex",
+          "start_char": 10000027,
+          "end_char": 15000052,
+          "formula_chars": 5000025
+        },
+        {
+          "part_index": 4,
+          "filename": "inline_root0_part_00004.tex",
+          "start_char": 15000052,
+          "end_char": 20000070,
+          "formula_chars": 5000018
+        },
+        {
+          "part_index": 5,
+          "filename": "inline_root0_part_00005.tex",
+          "start_char": 20000070,
+          "end_char": 25000092,
+          "formula_chars": 5000022
+        },
+        {
+          "part_index": 6,
+          "filename": "inline_root0_part_00006.tex",
+          "start_char": 25000092,
+          "end_char": 30000119,
+          "formula_chars": 5000027
+        },
+        {
+          "part_index": 7,
+          "filename": "inline_root0_part_00007.tex",
+          "start_char": 30000119,
+          "end_char": 35000137,
+          "formula_chars": 5000018
+        },
+        {
+          "part_index": 8,
+          "filename": "inline_root0_part_00008.tex",
+          "start_char": 35000137,
+          "end_char": 40000149,
+          "formula_chars": 5000012
+        },
+        {
+          "part_index": 9,
+          "filename": "inline_root0_part_00009.tex",
+          "start_char": 40000149,
+          "end_char": 45000167,
+          "formula_chars": 5000018
+        },
+        {
+          "part_index": 10,
+          "filename": "inline_root0_part_00010.tex",
+          "start_char": 45000167,
+          "end_char": 50000188,
+          "formula_chars": 5000021
+        },
+        {
+          "part_index": 11,
+          "filename": "inline_root0_part_00011.tex",
+          "start_char": 50000188,
+          "end_char": 55000217,
+          "formula_chars": 5000029
+        },
+        {
+          "part_index": 12,
+          "filename": "inline_root0_part_00012.tex",
+          "start_char": 55000217,
+          "end_char": 60000241,
+          "formula_chars": 5000024
+        },
+        {
+          "part_index": 13,
+          "filename": "inline_root0_part_00013.tex",
+          "start_char": 60000241,
+          "end_char": 65000255,
+          "formula_chars": 5000014
+        },
+        {
+          "part_index": 14,
+          "filename": "inline_root0_part_00014.tex",
+          "start_char": 65000255,
+          "end_char": 70000282,
+          "formula_chars": 5000027
+        },
+        {
+          "part_index": 15,
+          "filename": "inline_root0_part_00015.tex",
+          "start_char": 70000282,
+          "end_char": 75000311,
+          "formula_chars": 5000029
+        },
+        {
+          "part_index": 16,
+          "filename": "inline_root0_part_00016.tex",
+          "start_char": 75000311,
+          "end_char": 80000327,
+          "formula_chars": 5000016
+        },
+        {
+          "part_index": 17,
+          "filename": "inline_root0_part_00017.tex",
+          "start_char": 80000327,
+          "end_char": 85000353,
+          "formula_chars": 5000026
+        },
+        {
+          "part_index": 18,
+          "filename": "inline_root0_part_00018.tex",
+          "start_char": 85000353,
+          "end_char": 90000367,
+          "formula_chars": 5000014
+        },
+        {
+          "part_index": 19,
+          "filename": "inline_root0_part_00019.tex",
+          "start_char": 90000367,
+          "end_char": 95000392,
+          "formula_chars": 5000025
+        },
+        {
+          "part_index": 20,
+          "filename": "inline_root0_part_00020.tex",
+          "start_char": 95000392,
+          "end_char": 100000419,
+          "formula_chars": 5000027
+        },
+        {
+          "part_index": 21,
+          "filename": "inline_root0_part_00021.tex",
+          "start_char": 100000419,
+          "end_char": 105000442,
+          "formula_chars": 5000023
+        },
+        {
+          "part_index": 22,
+          "filename": "inline_root0_part_00022.tex",
+          "start_char": 105000442,
+          "end_char": 110000457,
+          "formula_chars": 5000015
+        },
+        {
+          "part_index": 23,
+          "filename": "inline_root0_part_00023.tex",
+          "start_char": 110000457,
+          "end_char": 115000469,
+          "formula_chars": 5000012
+        },
+        {
+          "part_index": 24,
+          "filename": "inline_root0_part_00024.tex",
+          "start_char": 115000469,
+          "end_char": 120000487,
+          "formula_chars": 5000018
+        },
+        {
+          "part_index": 25,
+          "filename": "inline_root0_part_00025.tex",
+          "start_char": 120000487,
+          "end_char": 125000513,
+          "formula_chars": 5000026
+        },
+        {
+          "part_index": 26,
+          "filename": "inline_root0_part_00026.tex",
+          "start_char": 125000513,
+          "end_char": 130000534,
+          "formula_chars": 5000021
+        },
+        {
+          "part_index": 27,
+          "filename": "inline_root0_part_00027.tex",
+          "start_char": 130000534,
+          "end_char": 135000548,
+          "formula_chars": 5000014
+        },
+        {
+          "part_index": 28,
+          "filename": "inline_root0_part_00028.tex",
+          "start_char": 135000548,
+          "end_char": 140000565,
+          "formula_chars": 5000017
+        },
+        {
+          "part_index": 29,
+          "filename": "inline_root0_part_00029.tex",
+          "start_char": 140000565,
+          "end_char": 145000585,
+          "formula_chars": 5000020
+        },
+        {
+          "part_index": 30,
+          "filename": "inline_root0_part_00030.tex",
+          "start_char": 145000585,
+          "end_char": 148320356,
+          "formula_chars": 3319771
+        }
+      ]
+    }
+  }
+}
